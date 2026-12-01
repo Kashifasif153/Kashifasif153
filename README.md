@@ -4,6 +4,23 @@
 
 📍 Pattoki, Punjab, Pakistan · 🌍 Open to international opportunities
 
+![Technical SEO](https://img.shields.io/badge/Technical_SEO-2563EB?style=flat)
+![Local SEO](https://img.shields.io/badge/Local_SEO-2563EB?style=flat)
+![E-commerce SEO](https://img.shields.io/badge/E--commerce_SEO-2563EB?style=flat)
+![Programmatic SEO](https://img.shields.io/badge/Programmatic_SEO-2563EB?style=flat)
+![AEO & GEO](https://img.shields.io/badge/AEO_%26_GEO-2563EB?style=flat)
+
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat&logo=woocommerce&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-96BF48?style=flat&logo=shopify&logoColor=white)
+![Elementor](https://img.shields.io/badge/Elementor-92003B?style=flat&logo=elementor&logoColor=white)
+![Google Search Console](https://img.shields.io/badge/Google_Search_Console-4285F4?style=flat&logo=googlesearchconsole&logoColor=white)
+![Google Analytics 4](https://img.shields.io/badge/Google_Analytics_4-E37400?style=flat&logo=googleanalytics&logoColor=white)
+![Semrush](https://img.shields.io/badge/Semrush-FF642D?style=flat&logo=semrush&logoColor=white)
+![Ahrefs](https://img.shields.io/badge/Ahrefs-FF7A59?style=flat&logo=ahrefs&logoColor=white)
+![Screaming Frog](https://img.shields.io/badge/Screaming_Frog-8DC63F?style=flat)
+![Moz Pro](https://img.shields.io/badge/Moz_Pro-1A1A1A?style=flat)
+
 ## What I do
 
 - **Technical SEO** — audits, crawlability & indexability, site architecture & internal linking, sitemaps & robots.txt, canonicalization, schema markup, Core Web Vitals & page speed, Search Console analysis, hreflang
