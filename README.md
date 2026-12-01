@@ -72,7 +72,7 @@ Digital Marketing (DigiSkills) · Search Engine Optimization (SEO) (DigiSkills) 
 ## Currently working on
 
 - My portfolio website — the static site is ready, and a WordPress / Elementor version is planned
-- Practical, small SEO resources drawn from real client work — e.g. technical SEO checklists and programmatic SEO page structures
+- Practical, small SEO resources drawn from real client work — [Technical SEO Audit Toolkit](https://github.com/Kashifasif153/technical-seo-audit-toolkit) and [Programmatic SEO Page Generator](https://github.com/Kashifasif153/programmatic-seo-page-generator)
 
 ## Let's connect
 
